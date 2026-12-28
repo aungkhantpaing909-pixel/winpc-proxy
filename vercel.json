@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/:path*",
+      "destination": "https://winpc-mcp.woffice1747.workers.dev/:path*"
+    }
+  ]
+}
